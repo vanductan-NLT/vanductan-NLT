@@ -1,46 +1,5 @@
-# Hi, I'm Tân — Full-Stack Developer & AI Automation Engineer
+<img src="./assets/cover.svg" width="100%" alt="Văn Đức Tân: I ship internal tools." />
 
-I build internal tools, automate workflows, and integrate AI into real products.  
-Currently leading a dev team at [NhiLe Holdings](https://nlh.nhi.sg/) (Singapore/Vietnam) while studying CS at UIT.
-
----
-
-## What I Do
-
-- **Full-Stack Development** — React, Next.js, Node.js, TypeScript, Python
-- **AI Integration** — Anthropic Claude API, Google Gemini, LLM-powered tools
-- **Workflow Automation** — n8n, Make.com, Telegram Bot, Google Sheets pipelines
-- **Backend & Infra** — Supabase, PostgreSQL, REST APIs, GitHub Actions, Vercel, Coolify
-
----
-
-## Background
-
-- **Team Lead @ NhiLe Holdings** — managing a 4-person dev team, shipping internal portals across education, HR, and finance verticals
-- **Automation work** — built and maintained multi-step pipelines on n8n and Make.com for real business operations (30-day student challenge systems, onboarding flows, content pipelines)
-- **SOP & system design** — designed architecture docs, API contracts, and onboarding systems for non-technical teams
-
----
-
-## Open for Freelance Work
-
-I'm available for short-to-mid-term remote projects. I work well on:
-
-- Small internal tools or dashboards that save your team hours every week
-- Automating repetitive business workflows (forms, notifications, data sync)
-- Adding AI features to existing apps
-- Bug fixes and performance improvements on React/Next.js/Node.js codebases
-
-**Contact:** [LinkedIn](https://www.linkedin.com/in/v%C4%83n-%C4%91%E1%BB%A9c-t%C3%A2n-963298276/) · [Facebook](https://www.facebook.com/tan7tntmt)
-
----
-
-## Tech Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+| Now | Build with | Reach me |
+|:--|:--|:--|
+| Team Lead, [NhiLe Holdings](https://nlh.nhi.sg/)<br>CS student, UIT | TypeScript · Next.js · Python<br>Supabase · n8n · Claude API | [Portfolio](https://vanductan.id.vn/) · [LinkedIn](https://www.linkedin.com/in/v%C4%83n-%C4%91%E1%BB%A9c-t%C3%A2n-963298276/)<br>[vanductan.nlt@gmail.com](mailto:vanductan.nlt@gmail.com) |
